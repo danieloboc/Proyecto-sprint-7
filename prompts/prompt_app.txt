@@ -1,0 +1,11 @@
+Actúa como un desarrollador experto en Python, Streamlit y Plotly Graph Objects. Escribe el código completo para una aplicación web interactiva en un archivo llamado app.py. 
+
+La aplicación debe incluir lo siguiente:
+
+1. Cargar los datos desde la ruta `data/iphone_sales.csv`.
+2. Un título y un encabezado interactivo con emojis acordes a la temática de ventas de iPhone (ej. 📱 Dashboard de Análisis de Ventas de iPhone).
+3. Tres casillas de verificación (st.checkbox) para controlar de forma dinámica la visualización de los siguientes componentes:
+   - Casilla 1: Gráfico de barras interactivo con Plotly Graph Objects que muestre la cantidad de unidades vendidas por modelo de iPhone.
+   - Casilla 2: Histograma interactivo con Plotly Graph Objects para analizar la distribución de precios en USD (price_usd).
+   - Casilla 3: Gráfico de dispersión (Scatter plot) con Plotly Graph Objects que muestre la relación entre la salud de la batería (battery_health_pct) y el precio en USD (price_usd).
+4. Todos los gráficos deben renderizarse con `use_container_width=True` para adaptarse al ancho de la interfaz y contar con títulos y etiquetas claras en los ejes.
