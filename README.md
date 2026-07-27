@@ -11,7 +11,7 @@
 Sigue este paso a paso para ejecutar el proyecto en tu entorno local:
 
 1. **Clonar el repositorio:**
-   git clone https://github.com/TU_USUARIO/Proyecto-sprint-7.git
+   git clone https://github.com/danieloboc/Proyecto-sprint-7.git
    cd Proyecto-sprint-7
 
 2. **Crear y activar el entorno virtual:**
