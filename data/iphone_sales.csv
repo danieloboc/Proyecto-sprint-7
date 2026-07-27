@@ -1,0 +1,251 @@
+sale_id,sale_date,model,storage_gb,color,condition,price_usd,units_sold,total_revenue_usd,sales_channel,is_unlocked,has_warranty,trade_in_applied,battery_health_pct
+SL-1001,2025-05-23,iPhone 16 Plus,128,Black Titanium,New,920.0,4,3680.0,Online Store,True,True,True,98
+SL-1002,2025-08-27,iPhone 15 Pro Max,512,Black Titanium,New,1232.0,4,4928.0,Retail Store,True,True,True,98
+SL-1003,2025-01-07,iPhone 16 Pro Max,1024,Natural Titanium,Used,907.68,5,4538.4,Wholesale,True,True,False,82
+SL-1004,2026-01-25,iPhone 13 Mini,128,Desert Titanium,Refurbished - Excellent,425.0,2,850.0,Wholesale,True,False,False,89
+SL-1005,2026-07-20,iPhone 17 Pro,256,Desert Titanium,Used,708.0,2,1416.0,Retail Store,True,False,False,81
+SL-1006,2025-08-27,iPhone 16 Pro Max,256,Natural Titanium,New,1220.0,2,2440.0,Wholesale,True,True,True,99
+SL-1007,2025-10-01,iPhone 14 Pro Max,512,Desert Titanium,Refurbished - Excellent,948.6,4,3794.4,Retail Store,True,True,True,93
+SL-1008,2026-07-25,iPhone 15 Pro,256,Space Gray,Refurbished - Excellent,932.96,5,4664.8,Retail Store,True,False,False,94
+SL-1009,2025-08-05,iPhone 17 Pro Max,256,Midnight,Refurbished - Good,936.0,2,1872.0,Marketplace,False,True,False,86
+SL-1010,2025-09-10,iPhone 14 Plus,512,Desert Titanium,Used,535.68,3,1607.04,Marketplace,True,True,False,79
+SL-1011,2025-04-04,iPhone 15 Pro Max,512,Gold,Refurbished - Good,887.04,8,7096.32,Retail Store,True,True,True,84
+SL-1012,2026-04-25,iPhone 17 Pro,1024,Silver,Used,877.92,7,6145.44,Wholesale,True,True,True,81
+SL-1013,2026-04-10,iPhone 17 Air,512,Starlight,New,1108.8,3,3326.4,Retail Store,True,True,True,99
+SL-1014,2025-06-15,iPhone 15 Plus,128,Desert Titanium,Refurbished - Good,612.0,6,3672.0,Wholesale,True,True,True,84
+SL-1015,2025-03-01,iPhone 15,128,Desert Titanium,New,750.0,4,3000.0,Online Store,True,True,False,99
+SL-1016,2025-05-12,iPhone 11 Pro Max,512,Starlight,Used,357.12,3,1071.36,Marketplace,True,True,False,83
+SL-1017,2026-01-18,iPhone 12 Pro Max,512,Silver,Refurbished - Excellent,653.48,7,4574.36,Retail Store,False,True,False,92
+SL-1018,2025-01-08,iPhone 13,128,Midnight,Refurbished - Good,396.0,4,1584.0,Online Store,True,False,True,85
+SL-1019,2026-05-13,iPhone 11 Pro,256,Black Titanium,New,470.4,11,5174.4,Retail Store,True,True,False,99
+SL-1020,2025-07-14,iPhone 17,512,Deep Purple,Used,662.16,7,4635.12,Marketplace,True,False,False,82
+SL-1021,2025-12-14,iPhone 14 Pro,1024,Midnight,New,1115.2,7,7806.4,Retail Store,True,True,True,98
+SL-1022,2025-10-13,iPhone 12 Pro Max,512,Blue Titanium,Used,461.28,3,1383.84,Online Store,True,True,True,81
+SL-1023,2026-02-21,iPhone 11 Pro,512,Blue Titanium,New,520.8,3,1562.4,Retail Store,True,True,False,98
+SL-1024,2025-09-29,iPhone 14 Plus,128,Starlight,Refurbished - Excellent,612.0,7,4284.0,Marketplace,True,True,False,88
+SL-1025,2025-08-11,iPhone 16 Pro Max,1024,Deep Purple,Used,907.68,5,4538.4,Online Store,True,True,True,78
+SL-1026,2025-07-10,iPhone 11 Pro,512,Midnight,Used,312.48,2,624.96,Marketplace,True,False,True,75
+SL-1027,2025-03-25,iPhone 12,256,Starlight,Refurbished - Excellent,474.3,1,474.3,Retail Store,False,True,False,97
+SL-1028,2025-11-04,iPhone 16 Pro,512,Space Gray,Refurbished - Excellent,1138.32,3,3414.96,Marketplace,True,True,True,94
+SL-1029,2026-06-03,iPhone 16,512,Gold,New,1016.8,4,4067.2,Wholesale,True,True,False,100
+SL-1030,2026-07-11,iPhone 11 Pro Max,64,Black Titanium,Refurbished - Good,345.6,8,2764.8,Wholesale,False,True,True,84
+SL-1031,2026-07-21,iPhone 16 Pro,128,Desert Titanium,Refurbished - Excellent,918.0,2,1836.0,Retail Store,True,False,False,89
+SL-1032,2025-09-15,iPhone 16 Pro Max,512,Silver,Refurbished - Excellent,1161.44,8,9291.52,Marketplace,False,True,True,92
+SL-1033,2025-05-14,iPhone 17 Pro Max,512,Gold,New,1456.0,13,18928.0,Marketplace,True,True,False,99
+SL-1034,2025-06-02,iPhone 15 Pro,1024,Deep Purple,New,1332.8,15,19992.0,Retail Store,True,True,True,98
+SL-1035,2025-02-10,iPhone 14 Pro,256,Midnight,New,918.4,15,13776.0,Retail Store,True,True,False,99
+SL-1036,2025-06-16,iPhone 16 Pro,128,Natural Titanium,Refurbished - Good,777.6,4,3110.4,Online Store,False,True,False,84
+SL-1037,2025-06-13,iPhone 12 Pro,512,Natural Titanium,Refurbished - Good,491.04,5,2455.2,Online Store,False,True,True,85
+SL-1038,2025-08-22,iPhone 15,128,Natural Titanium,Refurbished - Excellent,637.5,5,3187.5,Wholesale,True,False,False,93
+SL-1039,2025-01-29,iPhone 13 Mini,128,Gold,Refurbished - Good,360.0,6,2160.0,Wholesale,False,False,False,88
+SL-1040,2026-03-23,iPhone 11 Pro,64,Natural Titanium,Used,252.0,6,1512.0,Retail Store,False,True,True,86
+SL-1041,2026-01-08,iPhone 13 Mini,128,Desert Titanium,Used,300.0,4,1200.0,Wholesale,True,True,False,83
+SL-1042,2026-02-17,iPhone 16 Pro,128,Midnight,Refurbished - Good,777.6,6,4665.6,Marketplace,False,True,False,88
+SL-1043,2026-02-20,iPhone 16 Pro,1024,Starlight,Refurbished - Excellent,1248.48,5,6242.4,Wholesale,False,True,True,97
+SL-1044,2025-08-07,iPhone 12 Pro Max,256,Silver,Refurbished - Good,499.97,8,3999.76,Wholesale,False,True,False,89
+SL-1045,2025-08-19,iPhone 15 Plus,512,Space Gray,Refurbished - Good,758.88,5,3794.4,Online Store,True,True,False,85
+SL-1046,2025-07-19,iPhone 13,256,Blue Titanium,New,616.0,15,9240.0,Marketplace,False,True,False,99
+SL-1047,2025-06-30,iPhone 13,128,Space Gray,New,550.0,4,2200.0,Retail Store,True,True,False,99
+SL-1048,2026-03-30,iPhone 12,128,Black Titanium,Refurbished - Excellent,428.4,6,2570.4,Marketplace,True,True,False,96
+SL-1049,2025-10-11,iPhone 12 Pro,512,Midnight,Used,409.2,4,1636.8,Wholesale,False,True,False,79
+SL-1050,2025-11-24,iPhone 14 Pro Max,128,Gold,Refurbished - Good,648.0,6,3888.0,Retail Store,True,True,True,86
+SL-1051,2026-03-01,iPhone 13,256,Natural Titanium,Refurbished - Excellent,523.6,2,1047.2,Online Store,False,True,False,91
+SL-1052,2026-05-04,iPhone 12 Pro Max,256,Starlight,Used,416.64,7,2916.48,Marketplace,True,False,False,84
+SL-1053,2026-03-23,iPhone 17 Pro Max,512,Deep Purple,Refurbished - Excellent,1237.6,5,6188.0,Marketplace,True,True,False,91
+SL-1054,2026-02-08,iPhone 17,128,Silver,Used,534.0,1,534.0,Marketplace,True,True,True,84
+SL-1055,2025-12-02,iPhone 12 Mini,128,Deep Purple,Refurbished - Excellent,380.8,7,2665.6,Marketplace,True,False,False,92
+SL-1056,2026-07-07,iPhone 13 Mini,256,Midnight,Refurbished - Good,403.2,1,403.2,Online Store,True,False,False,89
+SL-1057,2025-01-21,iPhone 17 Air,256,Midnight,New,990.0,14,13860.0,Retail Store,True,True,False,98
+SL-1058,2025-09-20,iPhone 15,512,Gold,New,930.0,12,11160.0,Online Store,True,True,False,99
+SL-1059,2026-01-20,iPhone 17 Air,256,Silver,Refurbished - Good,712.8,5,3564.0,Retail Store,True,False,False,82
+SL-1060,2026-06-30,iPhone 12,256,Silver,Refurbished - Good,401.76,6,2410.56,Wholesale,True,True,False,82
+SL-1061,2026-04-16,iPhone 11,128,Gold,Used,235.2,6,1411.2,Wholesale,True,True,False,81
+SL-1062,2025-11-27,iPhone 16,512,Starlight,Used,610.08,5,3050.4,Marketplace,False,True,True,81
+SL-1063,2025-11-29,iPhone 13,256,Deep Purple,Used,369.6,8,2956.8,Wholesale,False,False,False,75
+SL-1064,2025-09-05,iPhone 13 Pro Max,512,Black Titanium,Refurbished - Good,669.6,2,1339.2,Retail Store,True,True,False,85
+SL-1065,2025-10-29,iPhone 16 Pro Max,512,Starlight,Used,819.84,2,1639.68,Wholesale,False,False,False,75
+SL-1066,2026-04-10,iPhone 15,512,Midnight,Refurbished - Good,669.6,6,4017.6,Online Store,False,False,False,87
+SL-1067,2025-08-10,iPhone 17,128,Desert Titanium,Refurbished - Good,640.8,4,2563.2,Wholesale,True,True,False,84
+SL-1068,2025-11-06,iPhone 12,64,Starlight,Refurbished - Good,324.0,3,972.0,Online Store,True,False,False,87
+SL-1069,2025-01-13,iPhone 11 Pro,512,Blue Titanium,Refurbished - Good,374.98,2,749.96,Marketplace,True,True,False,89
+SL-1070,2025-03-08,iPhone 13 Pro Max,256,Blue Titanium,New,840.0,2,1680.0,Online Store,True,True,False,99
+SL-1071,2025-11-08,iPhone 15 Pro Max,1024,Midnight,New,1364.0,13,17732.0,Online Store,True,True,True,98
+SL-1072,2026-03-30,iPhone 15 Pro,1024,Starlight,Refurbished - Excellent,1132.88,8,9063.04,Online Store,False,False,False,94
+SL-1073,2025-09-28,iPhone 16,512,Gold,New,1016.8,4,4067.2,Retail Store,True,True,True,100
+SL-1074,2026-04-07,iPhone 12 Pro,512,Starlight,New,682.0,7,4774.0,Online Store,True,True,False,98
+SL-1075,2025-09-28,iPhone 13,256,Natural Titanium,Refurbished - Good,443.52,4,1774.08,Online Store,False,True,False,83
+SL-1076,2025-03-03,iPhone 15 Pro,256,Desert Titanium,Refurbished - Excellent,932.96,2,1865.92,Wholesale,True,False,False,90
+SL-1077,2025-10-06,iPhone 14 Pro Max,128,Blue Titanium,Used,540.0,7,3780.0,Online Store,False,True,False,86
+SL-1078,2025-01-27,iPhone 16,128,Starlight,Used,492.0,5,2460.0,Online Store,False,False,True,84
+SL-1079,2026-03-23,iPhone 17 Air,256,Silver,Used,594.0,3,1782.0,Marketplace,False,True,False,79
+SL-1080,2025-12-04,iPhone 14,256,Starlight,Refurbished - Good,524.16,3,1572.48,Marketplace,False,True,False,83
+SL-1081,2025-09-16,iPhone 17 Pro Max,1024,Silver,New,1612.0,6,9672.0,Marketplace,False,True,False,98
+SL-1082,2026-06-15,iPhone 15 Plus,128,Blue Titanium,Used,510.0,4,2040.0,Online Store,False,False,False,75
+SL-1083,2025-05-05,iPhone 12 Pro Max,256,Gold,Refurbished - Excellent,590.24,8,4721.92,Wholesale,True,False,False,95
+SL-1084,2026-04-18,iPhone 15 Pro,128,Blue Titanium,Used,588.0,2,1176.0,Wholesale,True,True,False,78
+SL-1085,2025-09-07,iPhone 15 Plus,512,Natural Titanium,Refurbished - Good,758.88,8,6071.04,Retail Store,False,True,False,89
+SL-1086,2025-12-15,iPhone 16,512,Space Gray,Refurbished - Excellent,864.28,7,6049.96,Wholesale,True,True,False,92
+SL-1087,2025-12-20,iPhone 17,256,Blue Titanium,Used,598.08,8,4784.64,Wholesale,True,False,False,82
+SL-1088,2026-02-25,iPhone 12 Pro Max,512,Natural Titanium,Refurbished - Excellent,653.48,4,2613.92,Marketplace,False,False,False,94
+SL-1089,2025-04-13,iPhone 16 Pro,256,Silver,Used,725.76,6,4354.56,Marketplace,True,True,False,77
+SL-1090,2026-04-26,iPhone 11,256,Deep Purple,Refurbished - Excellent,368.9,2,737.8,Marketplace,True,True,False,90
+SL-1091,2026-07-09,iPhone 16 Plus,128,Midnight,Refurbished - Good,662.4,8,5299.2,Wholesale,False,False,True,87
+SL-1092,2025-04-13,iPhone 13,512,Gold,New,682.0,13,8866.0,Wholesale,False,True,False,98
+SL-1093,2026-01-19,iPhone 11,64,Black Titanium,Refurbished - Good,252.0,6,1512.0,Marketplace,True,True,False,86
+SL-1094,2026-01-27,iPhone 15 Pro Max,1024,Blue Titanium,Refurbished - Excellent,1159.4,2,2318.8,Retail Store,True,True,False,90
+SL-1095,2026-04-22,iPhone 13,256,Silver,Refurbished - Good,443.52,1,443.52,Marketplace,False,True,False,86
+SL-1096,2025-11-06,iPhone 14,512,Blue Titanium,Refurbished - Good,580.32,8,4642.56,Online Store,False,False,False,86
+SL-1097,2026-02-10,iPhone 13,256,Desert Titanium,Refurbished - Good,443.52,1,443.52,Marketplace,False,False,True,86
+SL-1098,2025-07-14,iPhone 17 Pro Max,512,Silver,Refurbished - Excellent,1237.6,4,4950.4,Online Store,False,True,False,93
+SL-1099,2025-04-03,iPhone 13 Pro,1024,Deep Purple,New,924.8,3,2774.4,Marketplace,True,True,False,100
+SL-1100,2025-06-18,iPhone 12 Pro,128,Starlight,Refurbished - Excellent,467.5,5,2337.5,Wholesale,False,False,False,93
+SL-1101,2026-02-11,iPhone 17 Pro,256,Silver,Used,708.0,4,2832.0,Marketplace,True,True,False,77
+SL-1102,2025-09-26,iPhone 11,128,Deep Purple,New,392.0,11,4312.0,Online Store,False,True,False,99
+SL-1103,2025-08-15,iPhone 16 Pro,256,Starlight,Used,725.76,6,4354.56,Marketplace,True,True,False,84
+SL-1104,2025-04-29,iPhone 12,64,Midnight,New,450.0,8,3600.0,Retail Store,True,True,True,99
+SL-1105,2025-04-12,iPhone 14 Plus,256,Starlight,Refurbished - Good,580.61,7,4064.27,Online Store,False,True,False,84
+SL-1106,2026-01-07,iPhone 16 Pro Max,512,Black Titanium,Refurbished - Excellent,1161.44,4,4645.76,Wholesale,True,False,False,95
+SL-1107,2025-04-04,iPhone 11 Pro,256,Space Gray,Refurbished - Good,338.69,8,2709.52,Wholesale,True,True,True,83
+SL-1108,2025-08-10,iPhone 13,128,Deep Purple,Refurbished - Excellent,467.5,4,1870.0,Retail Store,True,True,False,96
+SL-1109,2026-07-08,iPhone 17 Pro,1024,Gold,New,1463.2,3,4389.6,Online Store,True,True,False,98
+SL-1110,2025-11-28,iPhone 16 Pro,128,Space Gray,Refurbished - Excellent,918.0,4,3672.0,Retail Store,True,False,False,93
+SL-1111,2026-01-06,iPhone 17,256,Blue Titanium,New,996.8,8,7974.4,Retail Store,True,True,True,99
+SL-1112,2026-05-06,iPhone 16,128,Silver,Refurbished - Good,590.4,1,590.4,Marketplace,False,True,False,82
+SL-1113,2025-06-01,iPhone 16 Pro Max,512,Gold,New,1366.4,10,13664.0,Wholesale,True,True,True,99
+SL-1114,2026-06-02,iPhone 16,512,Silver,Refurbished - Good,732.1,8,5856.8,Retail Store,False,True,True,86
+SL-1115,2026-02-13,iPhone 14 Pro,1024,Deep Purple,Refurbished - Excellent,947.92,8,7583.36,Marketplace,True,True,True,93
+SL-1116,2025-04-04,iPhone 13 Pro Max,512,Natural Titanium,Refurbished - Good,669.6,2,1339.2,Online Store,True,True,True,89
+SL-1117,2025-05-06,iPhone 17,512,Space Gray,Refurbished - Good,794.59,6,4767.54,Wholesale,True,True,False,82
+SL-1118,2026-05-09,iPhone 16,256,Deep Purple,Refurbished - Good,661.25,3,1983.75,Wholesale,True,False,True,85
+SL-1119,2025-10-01,iPhone 12,128,Starlight,Refurbished - Excellent,428.4,1,428.4,Wholesale,True,False,False,96
+SL-1120,2025-03-13,iPhone 14,128,Silver,Refurbished - Excellent,552.5,7,3867.5,Retail Store,True,False,True,97
+SL-1121,2025-11-16,iPhone 14 Plus,256,Space Gray,Used,483.84,6,2903.04,Retail Store,False,True,True,77
+SL-1122,2026-03-11,iPhone 12 Pro,512,Desert Titanium,New,682.0,8,5456.0,Marketplace,True,True,False,99
+SL-1123,2026-03-17,iPhone 14 Pro,512,Black Titanium,Refurbished - Excellent,864.28,6,5185.68,Wholesale,False,False,False,89
+SL-1124,2025-11-05,iPhone 11 Pro,64,Starlight,Used,252.0,4,1008.0,Wholesale,True,True,False,75
+SL-1125,2025-06-29,iPhone 13 Pro Max,128,Natural Titanium,New,750.0,7,5250.0,Retail Store,False,True,False,100
+SL-1126,2026-03-23,iPhone 15 Plus,512,Deep Purple,Refurbished - Good,758.88,1,758.88,Marketplace,True,False,True,88
+SL-1127,2025-01-22,iPhone 15 Pro Max,512,Desert Titanium,Used,739.2,7,5174.4,Marketplace,False,True,False,76
+SL-1128,2025-09-07,iPhone 17 Pro Max,1024,Black Titanium,Refurbished - Good,1160.64,2,2321.28,Online Store,True,True,False,88
+SL-1129,2025-03-20,iPhone 14 Plus,256,Black Titanium,Refurbished - Good,580.61,3,1741.83,Retail Store,True,True,True,87
+SL-1130,2025-05-30,iPhone 17 Air,512,Desert Titanium,Refurbished - Good,798.34,2,1596.68,Retail Store,True,False,False,85
+SL-1131,2026-04-05,iPhone 17 Air,256,Deep Purple,Refurbished - Excellent,841.5,8,6732.0,Retail Store,False,True,False,95
+SL-1132,2025-10-09,iPhone 14 Pro Max,128,Black Titanium,Used,540.0,5,2700.0,Online Store,False,True,False,85
+SL-1133,2025-10-21,iPhone 13 Pro,1024,Desert Titanium,Used,554.88,6,3329.28,Marketplace,True,False,True,75
+SL-1134,2026-05-29,iPhone 14 Pro Max,128,Blue Titanium,Used,540.0,8,4320.0,Online Store,True,False,True,80
+SL-1135,2026-03-25,iPhone 17 Pro,512,Black Titanium,New,1321.6,4,5286.4,Retail Store,True,True,False,98
+SL-1136,2025-02-23,iPhone 14,256,Silver,Refurbished - Good,524.16,6,3144.96,Wholesale,False,True,False,88
+SL-1137,2025-12-08,iPhone 12,256,Deep Purple,Used,334.8,3,1004.4,Wholesale,False,False,False,79
+SL-1138,2025-11-14,iPhone 16 Plus,512,Gold,Used,684.48,2,1368.96,Online Store,True,True,False,84
+SL-1139,2025-11-13,iPhone 16 Plus,512,Deep Purple,Used,684.48,6,4106.88,Marketplace,False,False,False,75
+SL-1140,2025-04-14,iPhone 12 Pro Max,128,Deep Purple,Refurbished - Excellent,527.0,5,2635.0,Retail Store,True,True,True,89
+SL-1141,2026-03-25,iPhone 16,256,Midnight,Refurbished - Excellent,780.64,3,2341.92,Marketplace,True,False,False,90
+SL-1142,2025-11-13,iPhone 16,256,Midnight,Used,551.04,4,2204.16,Wholesale,True,True,False,83
+SL-1143,2025-06-15,iPhone 16 Pro,1024,Starlight,Used,881.28,7,6168.96,Online Store,False,True,False,81
+SL-1144,2025-03-27,iPhone 16 Plus,256,Blue Titanium,Refurbished - Good,741.89,5,3709.45,Retail Store,True,True,False,83
+SL-1145,2025-12-24,iPhone 17 Pro Max,512,Natural Titanium,New,1456.0,15,21840.0,Online Store,True,True,True,99
+SL-1146,2026-01-19,iPhone 14 Plus,512,Silver,Refurbished - Good,642.82,2,1285.64,Wholesale,True,False,False,88
+SL-1147,2025-05-23,iPhone 17 Pro,256,Blue Titanium,Refurbished - Excellent,1003.0,8,8024.0,Online Store,True,True,False,92
+SL-1148,2025-04-24,iPhone 11 Pro Max,64,Starlight,Refurbished - Good,345.6,7,2419.2,Online Store,True,True,False,84
+SL-1149,2026-05-27,iPhone 11 Pro,64,Black Titanium,Used,252.0,2,504.0,Retail Store,False,True,True,76
+SL-1150,2025-09-04,iPhone 16 Pro Max,256,Silver,Refurbished - Good,878.4,6,5270.4,Wholesale,False,True,False,82
+SL-1151,2026-02-01,iPhone 11 Pro Max,512,Starlight,New,595.2,1,595.2,Online Store,False,True,False,99
+SL-1152,2025-05-17,iPhone 14,128,Gold,Refurbished - Good,468.0,6,2808.0,Marketplace,True,False,False,83
+SL-1153,2025-02-07,iPhone 16 Pro Max,512,Midnight,Refurbished - Excellent,1161.44,8,9291.52,Online Store,True,False,True,89
+SL-1154,2025-07-15,iPhone 13 Pro Max,512,Deep Purple,Used,558.0,1,558.0,Wholesale,False,False,True,79
+SL-1155,2026-01-31,iPhone 12,128,Blue Titanium,Used,302.4,8,2419.2,Marketplace,False,False,False,86
+SL-1156,2026-03-17,iPhone 14,512,Black Titanium,Refurbished - Good,580.32,2,1160.64,Wholesale,True,True,False,88
+SL-1157,2025-11-10,iPhone 13 Pro Max,128,Desert Titanium,New,750.0,5,3750.0,Marketplace,True,True,False,100
+SL-1158,2025-12-28,iPhone 12 Pro,512,Starlight,Used,409.2,1,409.2,Online Store,False,True,False,82
+SL-1159,2025-02-01,iPhone 11 Pro Max,512,Space Gray,Used,357.12,3,1071.36,Retail Store,False,False,False,83
+SL-1160,2025-06-07,iPhone 11 Pro Max,64,Deep Purple,Refurbished - Good,345.6,1,345.6,Marketplace,False,True,False,88
+SL-1161,2025-11-18,iPhone 17 Air,256,Silver,Refurbished - Excellent,841.5,7,5890.5,Online Store,False,True,False,93
+SL-1162,2025-09-26,iPhone 17,128,Midnight,Used,534.0,2,1068.0,Wholesale,False,True,False,83
+SL-1163,2026-04-08,iPhone 16 Pro Max,512,Silver,Refurbished - Excellent,1161.44,2,2322.88,Wholesale,True,False,False,90
+SL-1164,2025-06-11,iPhone 16 Pro,512,Deep Purple,New,1339.2,14,18748.8,Retail Store,True,True,False,99
+SL-1165,2026-01-05,iPhone 12,64,Blue Titanium,Refurbished - Excellent,382.5,1,382.5,Retail Store,True,True,False,95
+SL-1166,2026-05-06,iPhone 16,128,Natural Titanium,New,820.0,12,9840.0,Online Store,True,True,False,99
+SL-1167,2026-06-14,iPhone 12 Mini,128,Gold,New,448.0,11,4928.0,Retail Store,False,True,False,99
+SL-1168,2025-11-08,iPhone 17 Air,256,Midnight,Used,594.0,3,1782.0,Wholesale,True,False,False,76
+SL-1169,2026-07-19,iPhone 15 Plus,256,Gold,New,952.0,11,10472.0,Wholesale,True,True,False,98
+SL-1170,2025-06-07,iPhone 16,512,Desert Titanium,New,1016.8,10,10168.0,Wholesale,True,True,False,100
+SL-1171,2025-09-29,iPhone 17 Pro Max,1024,Desert Titanium,New,1612.0,1,1612.0,Marketplace,True,True,False,98
+SL-1172,2025-10-24,iPhone 16,512,Blue Titanium,New,1016.8,9,9151.2,Retail Store,False,True,False,100
+SL-1173,2025-03-03,iPhone 17 Pro,1024,Blue Titanium,Used,877.92,2,1755.84,Marketplace,False,False,False,82
+SL-1174,2026-02-13,iPhone 12 Pro Max,256,Black Titanium,Refurbished - Excellent,590.24,6,3541.44,Online Store,True,False,False,93
+SL-1175,2025-09-11,iPhone 13 Pro Max,256,Starlight,Used,504.0,8,4032.0,Marketplace,True,False,True,79
+SL-1176,2025-07-14,iPhone 16,256,Black Titanium,Refurbished - Excellent,780.64,6,4683.84,Marketplace,True,True,False,93
+SL-1177,2026-06-02,iPhone 15,256,Midnight,Used,504.0,7,3528.0,Wholesale,True,True,False,76
+SL-1178,2026-07-04,iPhone 11 Pro,64,Natural Titanium,Refurbished - Good,302.4,5,1512.0,Retail Store,False,False,True,89
+SL-1179,2026-02-15,iPhone 13 Mini,512,Deep Purple,Refurbished - Good,446.4,1,446.4,Wholesale,False,False,False,87
+SL-1180,2025-05-12,iPhone 11 Pro Max,256,Deep Purple,Used,322.56,2,645.12,Wholesale,False,True,False,84
+SL-1181,2026-05-28,iPhone 15 Pro,512,Gold,Refurbished - Excellent,1032.92,7,7230.44,Wholesale,True,False,True,97
+SL-1182,2025-12-02,iPhone 17 Pro,512,Gold,Used,792.96,3,2378.88,Marketplace,True,True,False,84
+SL-1183,2026-05-02,iPhone 16,512,Deep Purple,Refurbished - Good,732.1,5,3660.5,Online Store,False,True,False,89
+SL-1184,2025-08-22,iPhone 14 Pro,512,Desert Titanium,New,1016.8,11,11184.8,Marketplace,False,True,True,99
+SL-1185,2025-02-02,iPhone 12 Pro,512,Midnight,Used,409.2,4,1636.8,Online Store,True,True,True,85
+SL-1186,2026-02-25,iPhone 14 Pro Max,512,Space Gray,Used,669.6,4,2678.4,Retail Store,True,True,False,81
+SL-1187,2025-06-27,iPhone 15 Plus,128,Black Titanium,Refurbished - Good,612.0,6,3672.0,Wholesale,False,True,False,88
+SL-1188,2025-11-02,iPhone 16 Pro,512,Starlight,Used,803.52,5,4017.6,Retail Store,True,False,False,78
+SL-1189,2025-10-08,iPhone 16 Pro Max,1024,Natural Titanium,Used,907.68,6,5446.08,Wholesale,False,False,False,82
+SL-1190,2025-12-21,iPhone 17 Air,256,Blue Titanium,Refurbished - Good,712.8,2,1425.6,Retail Store,True,True,False,86
+SL-1191,2025-09-03,iPhone 12 Pro Max,512,Midnight,Refurbished - Good,553.54,2,1107.08,Online Store,False,False,False,84
+SL-1192,2025-01-06,iPhone 12,128,Natural Titanium,Refurbished - Good,362.88,3,1088.64,Marketplace,False,True,False,83
+SL-1193,2025-03-02,iPhone 15,512,Desert Titanium,Refurbished - Excellent,790.5,5,3952.5,Retail Store,True,True,True,93
+SL-1194,2026-02-11,iPhone 15 Pro,128,Starlight,Refurbished - Excellent,833.0,1,833.0,Online Store,True,True,False,90
+SL-1195,2026-07-11,iPhone 11,128,Gold,New,392.0,8,3136.0,Marketplace,True,True,False,99
+SL-1196,2026-04-15,iPhone 13 Mini,128,Gold,New,500.0,12,6000.0,Online Store,True,True,False,98
+SL-1197,2026-03-14,iPhone 17,256,Natural Titanium,Refurbished - Good,717.7,7,5023.9,Online Store,True,True,True,84
+SL-1198,2025-09-25,iPhone 12 Pro,128,Starlight,Used,330.0,1,330.0,Wholesale,False,False,False,78
+SL-1199,2025-05-02,iPhone 13 Pro,128,Natural Titanium,Refurbished - Good,489.6,1,489.6,Wholesale,False,True,False,85
+SL-1200,2025-05-17,iPhone 16 Pro Max,256,Desert Titanium,Refurbished - Good,878.4,4,3513.6,Wholesale,False,True,False,85
+SL-1201,2026-06-23,iPhone 14 Pro,1024,Silver,Refurbished - Excellent,947.92,2,1895.84,Online Store,True,True,False,97
+SL-1202,2025-06-18,iPhone 11 Pro,512,Silver,Refurbished - Excellent,442.68,3,1328.04,Retail Store,False,False,False,96
+SL-1203,2025-02-26,iPhone 16 Pro Max,1024,Blue Titanium,Used,907.68,8,7261.44,Online Store,True,True,False,83
+SL-1204,2025-01-04,iPhone 15 Pro,1024,Space Gray,Refurbished - Good,959.62,5,4798.1,Marketplace,True,True,True,88
+SL-1205,2026-04-29,iPhone 14,512,Starlight,New,806.0,15,12090.0,Marketplace,True,True,True,98
+SL-1206,2026-01-22,iPhone 12 Pro,128,Deep Purple,Used,330.0,8,2640.0,Online Store,False,False,False,81
+SL-1207,2025-01-04,iPhone 12 Pro,512,Blue Titanium,Used,409.2,4,1636.8,Marketplace,True,True,False,86
+SL-1208,2025-06-08,iPhone 15 Pro,1024,Space Gray,Refurbished - Excellent,1132.88,6,6797.28,Marketplace,True,False,True,95
+SL-1209,2025-02-04,iPhone 16,128,Midnight,Refurbished - Excellent,697.0,2,1394.0,Online Store,True,True,True,89
+SL-1210,2025-05-24,iPhone 14 Plus,256,Midnight,Refurbished - Excellent,685.44,1,685.44,Wholesale,False,True,False,91
+SL-1211,2026-06-18,iPhone 15 Pro Max,1024,Starlight,Refurbished - Good,982.08,3,2946.24,Online Store,True,False,False,86
+SL-1212,2026-01-26,iPhone 15 Pro,256,Natural Titanium,Used,658.56,6,3951.36,Marketplace,False,True,False,75
+SL-1213,2025-09-04,iPhone 12 Mini,128,Gold,Used,268.8,8,2150.4,Marketplace,True,True,False,83
+SL-1214,2026-02-02,iPhone 11 Pro,512,Deep Purple,Used,312.48,3,937.44,Online Store,False,False,False,83
+SL-1215,2026-01-22,iPhone 14 Pro Max,512,Silver,New,1116.0,5,5580.0,Retail Store,True,True,True,98
+SL-1216,2025-11-07,iPhone 17 Pro,1024,Midnight,Refurbished - Excellent,1243.72,6,7462.32,Retail Store,True,True,True,91
+SL-1217,2026-02-11,iPhone 17,128,Starlight,Used,534.0,4,2136.0,Marketplace,True,True,False,86
+SL-1218,2026-04-23,iPhone 14 Pro Max,512,Deep Purple,Refurbished - Good,803.52,8,6428.16,Retail Store,False,False,False,87
+SL-1219,2025-05-30,iPhone 14,256,Starlight,Used,436.8,4,1747.2,Retail Store,True,False,False,84
+SL-1220,2026-05-27,iPhone 12 Pro Max,256,Starlight,Refurbished - Excellent,590.24,4,2360.96,Marketplace,True,True,False,97
+SL-1221,2025-06-23,iPhone 17,512,Gold,Used,662.16,6,3972.96,Online Store,False,False,False,77
+SL-1222,2025-05-21,iPhone 15 Plus,128,Silver,New,850.0,7,5950.0,Retail Store,True,True,False,98
+SL-1223,2026-05-15,iPhone 11,64,Space Gray,Used,210.0,8,1680.0,Online Store,False,False,False,75
+SL-1224,2025-07-03,iPhone 15 Plus,512,Black Titanium,Refurbished - Good,758.88,7,5312.16,Retail Store,False,False,True,82
+SL-1225,2025-03-22,iPhone 13,128,Blue Titanium,Refurbished - Good,396.0,7,2772.0,Retail Store,False,False,False,86
+SL-1226,2026-02-20,iPhone 16 Pro Max,256,Space Gray,Refurbished - Good,878.4,2,1756.8,Online Store,True,False,False,82
+SL-1227,2025-12-06,iPhone 16 Pro Max,256,Black Titanium,New,1220.0,11,13420.0,Online Store,False,True,True,99
+SL-1228,2025-10-15,iPhone 13,128,Gold,Used,330.0,2,660.0,Wholesale,False,True,True,75
+SL-1229,2025-11-03,iPhone 11,64,Desert Titanium,Refurbished - Excellent,297.5,2,595.0,Marketplace,False,False,False,94
+SL-1230,2026-05-28,iPhone 16 Pro,512,Space Gray,Used,803.52,2,1607.04,Online Store,True,True,False,86
+SL-1231,2026-02-11,iPhone 14 Pro,256,Space Gray,New,918.4,13,11939.2,Wholesale,True,True,False,100
+SL-1232,2026-03-19,iPhone 17 Pro,512,Silver,Used,792.96,7,5550.72,Wholesale,True,False,False,80
+SL-1233,2026-01-25,iPhone 17 Pro,256,Natural Titanium,New,1180.0,3,3540.0,Wholesale,True,True,False,99
+SL-1234,2026-01-04,iPhone 14,128,Silver,New,650.0,8,5200.0,Retail Store,True,True,False,99
+SL-1235,2025-04-16,iPhone 11 Pro Max,64,Black Titanium,Used,288.0,7,2016.0,Online Store,False,False,False,83
+SL-1236,2026-02-28,iPhone 16,512,Black Titanium,Refurbished - Good,732.1,5,3660.5,Retail Store,False,False,True,82
+SL-1237,2025-05-23,iPhone 15 Pro Max,1024,Blue Titanium,Refurbished - Excellent,1159.4,3,3478.2,Retail Store,False,False,False,94
+SL-1238,2026-05-11,iPhone 11 Pro Max,64,Starlight,Used,288.0,5,1440.0,Retail Store,False,True,False,81
+SL-1239,2025-05-19,iPhone 17,512,Deep Purple,Used,662.16,2,1324.32,Marketplace,True,False,False,82
+SL-1240,2025-11-04,iPhone 17 Pro,512,Blue Titanium,Used,792.96,3,2378.88,Wholesale,False,False,False,81
+SL-1241,2025-11-30,iPhone 12 Pro,256,Deep Purple,Refurbished - Good,443.52,4,1774.08,Online Store,False,False,False,89
+SL-1242,2026-04-18,iPhone 15 Pro Max,256,Blue Titanium,Refurbished - Excellent,935.0,1,935.0,Wholesale,False,True,False,96
+SL-1243,2025-05-23,iPhone 17 Pro Max,1024,Midnight,New,1612.0,8,12896.0,Wholesale,False,True,False,100
+SL-1244,2026-05-06,iPhone 16 Pro,256,Black Titanium,Used,725.76,8,5806.08,Online Store,False,True,False,76
+SL-1245,2025-12-30,iPhone 17 Pro,512,Desert Titanium,New,1321.6,11,14537.6,Online Store,True,True,False,98
+SL-1246,2025-01-11,iPhone 15 Pro Max,1024,Black Titanium,Used,818.4,2,1636.8,Retail Store,False,False,False,81
+SL-1247,2025-12-20,iPhone 14 Pro Max,512,Silver,Used,669.6,3,2008.8,Wholesale,False,True,False,85
+SL-1248,2025-12-18,iPhone 14 Pro,128,Midnight,New,820.0,5,4100.0,Marketplace,True,True,False,99
+SL-1249,2026-04-09,iPhone 14,256,Silver,New,728.0,12,8736.0,Wholesale,False,True,False,100
+SL-1250,2025-04-22,iPhone 11 Pro,512,Midnight,New,520.8,11,5728.8,Retail Store,True,True,False,99

@@ -1,0 +1,13 @@
+Genera un conjunto de datos sintético en formato CSV.
+
+La temática del conjunto de datos debe ser sobre:  Ventas de celulares (solo iphones, que abarque desde el iphone 11 hasta el 17 pro max)
+
+el conjunto de datos  debe cumplir con las siguientes directrices:
+
+1. Generar exactamente [250] filas de datos aleatorios pero realistas.
+
+2. Contener obligatoriamente columnas categoricas, numericas, de fecha y boolenas
+
+3. Genera los datos separados por comas 
+
+4. Revisa que los datos sean consistentes y armoniosos
