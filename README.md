@@ -1,46 +1,52 @@
-# Proyecto-sprint-7
-Proyecto del Sprint 7 de TripleTen sobre ventas de celulares
-
 # 📱 Dashboard de Análisis de Ventas de iPhone
 
-¡Bienvenido al repositorio oficial del **Dashboard de Análisis de Ventas de iPhone**! Esta aplicación web interactiva fue diseñada para explorar, analizar y visualizar de manera dinámica las tendencias de mercado, precios, distribución por modelo y métricas clave de dispositivos iPhone a partir de datos de ventas.
+¡Bienvenido al repositorio del **Dashboard de Análisis de Ventas de iPhone**! Esta es una aplicación web interactiva desarrollada para explorar y analizar a fondo el mercado de teléfonos celulares iPhone, transformando datos de ventas en insights clave mediante visualizaciones dinámicas.
 
-> "Transformando datos de mercado móvil en insights interactivos para la toma de decisiones."
+> "El análisis de datos es el puente entre la información cruda y las decisiones estratégicas de negocio."
 
 ---
 
-## 🚀 Características Principales
+## 🚀 Instalación y Configuración en Local
 
-* 📊 **Análisis por Modelo:** Visualización de la cantidad de unidades vendidas clasificadas por versión de iPhone mediante gráficos de barras interactivos.
-* 💰 **Distribución de Precios:** Histograma dinámico para examinar los rangos de precios en USD (`price_usd`).
-* 🔋 **Salud de Batería vs. Precio:** Gráfico de dispersión (*Scatter plot*) que analiza la correlación entre la degradación de la batería (`battery_health_pct`) y el precio final del dispositivo.
-* ⚙️ **Interactividad Dinámica:** Filtros y casillas de verificación en tiempo real impulsados por Streamlit y Plotly.
+Sigue este paso a paso para ejecutar el proyecto en tu entorno local:
+
+1. **Clonar el repositorio:**
+   git clone https://github.com/TU_USUARIO/Proyecto-sprint-7.git
+   cd Proyecto-sprint-7
+
+2. **Crear y activar el entorno virtual:**
+   python3 -m venv cellphones_env
+   source cellphones_env/bin/activate
+
+3. **Instalar dependencias requeridas:**
+   pip install -r requirements.txt
+
+4. **Iniciar la aplicación interactiva:**
+   streamlit run app.py
 
 ---
 
 ## 🛠️ Tecnologías Utilizadas
 
-* **Lenguaje de Programación:** Python 3.13
-* **Análisis de Datos:** Pandas
-* **Visualización Interactiva:** Plotly Graph Objects
-* **Despliegue de Aplicación Web:** Streamlit
-* **Entorno de Desarrollo:** Visual Studio Code & Jupyter Notebooks
-* **Control de Versiones:** Git & GitHub
+* **Python:** Lenguaje principal para el procesamiento de datos y la lógica del sistema.
+* **Pandas:** Manipulación, limpieza y estructuración de los datos de ventas.
+* **Streamlit:** Framework para la creación y despliegue del dashboard web interactivo.
+* **Plotly Graph Objects:** Generación de gráficos interactivos de alto nivel.
+* **VS Code:** Entorno de desarrollo integrado (IDE) para el flujo de trabajo.
+* **Git / GitHub:** Control de versiones y alojamiento del código fuente.
 
 ---
 
 ## 📁 Estructura del Proyecto
 
-```text
 PROYECTO-SPRINT-7/
-├── data/
-│   └── iphone_sales.csv      # Dataset principal con datos de ventas
-├── notebooks/
-│   └── EDA.ipynb             # Análisis Exploratorio de Datos en Jupyter
-├── prompts/
-│   ├── prompt_app.txt        # Prompt utilizado para estructurar app.py
-│   ├── prompt_datos.txt      # Prompt para el procesamiento y análisis del dataset
-│   └── prompt_readme.txt     # Prompt utilizado para redactar esta documentación
-├── app.py                    # Aplicación web interactiva de Streamlit
-├── requirements.txt          # Lista de librerías y dependencias
-└── README.md                 # Documentación principal del proyecto
+├── data/               # Contiene el dataset principal (iphone_sales.csv)
+├── notebooks/          # Cuadernos Jupyter (EDA.ipynb) para el análisis exploratorio
+├── prompts/            # Prompts utilizados para la generación de código y documentación
+├── app.py              # Código fuente de la aplicación interactiva de Streamlit
+├── requirements.txt    # Lista de dependencias necesarias para ejecutar el proyecto
+└── README.md           # Documentación principal del repositorio
+
+---
+
+*¡Proyecto listo para ser explorado y puesto a prueba en producción!* 🚀
